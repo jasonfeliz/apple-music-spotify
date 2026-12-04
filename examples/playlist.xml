@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Tracks</key>
+  <dict>
+    <key>1</key>
+    <dict>
+      <key>Track ID</key><integer>1</integer>
+      <key>Name</key><string>Song &amp; More</string>
+      <key>Artist</key><string>Example Artist</string>
+      <key>Album</key><string>Example Album</string>
+      <key>ISRC</key><string>US-AAA-00-00001</string>
+      <key>Kind</key><string>Apple Music AAC audio file</string>
+    </dict>
+    <key>2</key>
+    <dict>
+      <key>Track ID</key><integer>2</integer>
+      <key>Name</key><string>Only In Library</string>
+      <key>Artist</key><string>Other Artist</string>
+      <key>Album</key><string>Loose</string>
+    </dict>
+    <key>3</key>
+    <dict>
+      <key>Track ID</key><integer>3</integer>
+      <key>Name</key><string>A Video</string>
+      <key>Artist</key><string>Someone</string>
+      <key>Track Type</key><string>Music Video</string>
+    </dict>
+  </dict>
+  <key>Playlists</key>
+  <array>
+    <dict>
+      <key>Name</key><string>Library</string>
+      <key>Master</key><true/>
+      <key>Playlist Items</key>
+      <array>
+        <dict><key>Track ID</key><integer>1</integer></dict>
+        <dict><key>Track ID</key><integer>2</integer></dict>
+      </array>
+    </dict>
+    <dict>
+      <key>Name</key><string>Road Trip</string>
+      <key>Playlist Items</key>
+      <array>
+        <dict><key>Track ID</key><integer>1</integer></dict>
+      </array>
+    </dict>
+  </array>
+</dict>
+</plist>

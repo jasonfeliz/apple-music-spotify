@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+config.local.json
+data/*
+!data/.gitkeep
+secrets/
+*.p8
+*.log
+.DS_Store
